@@ -1,0 +1,5 @@
+colmap_vis
+match_pairs
+*.png
+*.txt
+*.db
